@@ -51,7 +51,7 @@ decorate.h
    "activetab": "FALSE",
    "apppath": "C:/path/to/default.exe",
    "cmdline": "--some --default --command --option"
-   "parser":"cpplint.py_VS7"
+   "parser": "cpplint.py_VS7"
   },
   "item": {
    "file":"kouetsapp.cpp"
